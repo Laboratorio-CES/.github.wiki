@@ -1,1 +1,3 @@
 # Configuración IDE
+
+# Configuración SonarQube
