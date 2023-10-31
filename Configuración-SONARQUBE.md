@@ -1,0 +1,1 @@
+Armar configuración para Sonarqube.
