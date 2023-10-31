@@ -1,3 +1,1 @@
 # Configuración IDE
-
-## Intellij IDEA
